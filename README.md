@@ -1,3 +1,23 @@
+
+## Python Learning Progress
+
+### Day 1 – December 6, 2026
+
+- [x] Variables
+- [x] Data Types
+- [x] Input and Output
+- [x] Arithmetic Operators
+- [x] Comparison Operators
+- [x] Logical Operators
+- [x] Assignment Operators
+- [x] Membership Operators
+- [x] Identity Operators
+- [x] Conditional Statements
+- [x] Student Marks Calculator – Mini Project 1
+
+### Upcoming Topics
+- [ ] For Loop
+- [ ] While Loop
 # AI/ML Learning Journey 🚀
 
 ## About Me
